@@ -1,4 +1,5 @@
-## Resolución:
+## Resolución caso practico Etica y deontologia:
+
 1) Sí. El delito en cuestión es la publicación de datos personales sin previo consentimiento de las personas perjudicadas, la manipulación indebida de datos privados sin previo acuerdo de las partes está penado por la ley y corresponde 
 realizar una denuncia en dicha situación. 
 
