@@ -7,5 +7,5 @@ La realización de reuniones diarias (daily meetings), donde cada desarrollador 
 ## PLAN DE ACCION: 
 Acordar un horario y un medio para poder llevar a cabo daily meetings para que esta sea de manera sincrónica.
 
-Se adjunta pizarra de la [retrospectiva](https://whiteboard.office.com/me/whiteboards/e5c23e75-6a25-43ab-bd39-4d9113cfca9c)
+Se adjunta [pizarra de la retrospectiva](https://whiteboard.office.com/me/whiteboards/e5c23e75-6a25-43ab-bd39-4d9113cfca9c)
 
